@@ -4,7 +4,7 @@ role: Intern — Robotics / Physical AI
 org: Porsche Engineering
 place: Bietigheim-Bissingen
 start: 2026-05
-end: present
+end: 2026-10
 plain: Making humanoid, four-legged and wheeled robots useful for real industrial work.
 ---
 

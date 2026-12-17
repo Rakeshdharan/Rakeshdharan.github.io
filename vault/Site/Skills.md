@@ -9,7 +9,7 @@ title: Skills
 
 - PPO, SAC, DDPG, SARSA
 - Behaviour cloning, DAgger
-- ACT, SmolVLA, X-VLA (LeRobot)
+- ACT, SmolVLA, X-VLA, VLA-JEPA (LeRobot)
 - PyTorch, Gymnasium
 
 ## Control

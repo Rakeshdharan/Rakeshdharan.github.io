@@ -12,6 +12,7 @@ title: Recognition
 - Role of UAVs in Innovating Agriculture with Future Applications: A Review
 
 ## Awards & competitions
+- 1st Place (Hugging Face Track), HackLab Robotics AI × Robotics Hackathon Berlin 2026 — Team LePet
 - Siemens Healthineers Hackathon 2026 — Challenge C2 (CathLab Companion)
 - e-Yantra Robotics Competition
 - VISAI 2021 International Project Competition

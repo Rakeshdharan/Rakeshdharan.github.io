@@ -1,8 +1,8 @@
 ---
 title: Humanoid walking with reinforcement learning
 status: published
-featured: true
-order: 2
+featured: false
+order: 4
 year: 2025
 context: TU Dortmund project · Booster T1 humanoid
 domains: [Robot learning, Control]
